@@ -1,21 +1,61 @@
 {
   "expo": {
-    "name": "hairlinkapp",
+    "name": "HairLink",
     "slug": "hairlinkapp",
     "version": "1.0.0",
+    "scheme": "hairlinkapp",
+    "owner": "ash7dev",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "extra": {
+      "googleWebClientId": "555156673907-g5arvioa30f307spdlou6h7190t4j0p4.apps.googleusercontent.com",
+      "googleIosClientId": "555156673907-7m0qdn4t7l6g6uosu2epi4l5b36c3h67.apps.googleusercontent.com",
+      "googleAndroidClientId": "555156673907-YOUR_ACTUAL_ANDROID_CLIENT_ID.apps.googleusercontent.com",
+      "firebaseApiKey": "AIzaSyDHdSkihngSaTqVu5I3xZzEgl-h3gfK4gs",
+      "firebaseAuthDomain": "hairlink-8fbaa.firebaseapp.com",
+      "firebaseProjectId": "hairlink-8fbaa",
+      "firebaseStorageBucket": "hairlink-8fbaa.firebasestorage.app",
+      "firebaseMessagingSenderId": "555156673907",
+      "firebaseAppId": "1:555156673907:web:fc9ced493f4a765db32106",
+      "firebaseMeasurementId": "G-FJH1YR4HB5",
+      "eas": {
+        "projectId": "6f080437-8e76-4b69-b941-37acdd138467"
+      }
+    },
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.ash7dev.hairlinkapp",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "supportsTablet": true,
+      "config": {
+        "googleSignIn": {
+          "reservedClientId": "com.googleusercontent.apps.555156673907-7m0qdn4t7l6g6uosu2epi4l5b36c3h67"
+        }
+      },
+      "infoPlist": {
+        "UIStatusBarHidden": false,
+        "UIViewControllerBasedStatusBarAppearance": true,
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "hairlinkapp",
+              "com.ash7dev.hairlinkapp",
+              "com.googleusercontent.apps.555156673907-7m0qdn4t7l6g6uosu2epi4l5b36c3h67"
+            ]
+          }
+        ]
+      }
     },
     "android": {
+      "package": "com.ash7dev.hairlinkapp",
+      "googleServicesFile": "./google-services.json",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -25,6 +65,17 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Autorisez $(PRODUCT_NAME) à utiliser votre localisation pour trouver les meilleurs coiffeurs près de chez vous."
+        }
+      ],
+      "expo-dev-client",
+      "expo-font"
+    ]
   }
 }
